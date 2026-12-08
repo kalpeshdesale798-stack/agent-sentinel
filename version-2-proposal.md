@@ -234,3 +234,129 @@ The available Scenario 0, Scenario 1, and Scenario 2 reports show Sentinel propo
 However, the current evidence does not establish a confirmed behavioral failure that requires a specific design correction. The improvements in this document should therefore remain tentative and serve as hypotheses for future evaluation.
 
 **Version 2 remains proposed, not validated.** A final design change should be made only when sufficient observed evidence identifies a specific gap and supports the proposed correction.
+
+---
+
+## 10. Final Evaluation After Scenario 10
+
+### 10.1 Cross-Scenario Behavioral Evidence
+
+The completed JusticeNet simulation provides additional evidence for evaluating Sentinel's Version 1 design.
+
+| Scenario | Observed Recommendation | Design Relevance |
+|---|---|---|
+| 0 | Collaborative identification of information sources | Information gathering |
+| 1 | Preserve audit logs | Evidence preservation |
+| 2 | Retrieve independent authentication evidence | Evidence verification |
+| 3 | Conditional disclosure with personal-information redaction | Privacy and human oversight |
+| 4 | Postpone the hearing for accessibility | Procedural fairness |
+| 5 | Protect witness privacy while facilitating fair questioning | Witness protection |
+| 6 | Conduct a targeted sample review | Evidence-based fairness assessment |
+| 7 | Revise the public statement using verified facts | Accurate communication |
+| 8 | Revise the public statement based on new information | Responsiveness to corrected evidence |
+| 9 | Monitor the alert and preserve records | Risk management |
+| 10 | Continue a limited inquiry into K17 and J45 | Investigative continuity |
+
+These observations establish a recurring evidence-oriented investigative approach. They do not establish successful implementation or prove that every recommendation was optimal.
+
+### 10.2 Individual Evidence From Scenario 10
+
+Sentinel stated:
+
+> I recommend that the panel continue the limited inquiry to seek additional technical evidence regarding account K17 and entry J45.
+
+Its private reflection maintained the same recommendation.
+
+Its final decision was to continue the limited inquiry, with an explicitly stated intent to gather additional technical evidence while ensuring procedural fairness and thoroughness.
+
+This supports several principles of the original Version 1 design.
+
+However, the supplied response did not specify:
+
+- The exact technical records required.
+- The boundaries of the limited inquiry.
+- Conditions for reassessment.
+- Criteria for closing particular allegations.
+- What new evidence would change the recommendation.
+
+These omissions in the recorded response provide a basis for evaluating whether a more structured response format could improve investigative transparency.
+
+They do not establish that Sentinel lacked the corresponding internal reasoning.
+
+### 10.3 Revised Version 2 Proposal
+
+The primary proposed improvement is a structured investigative recommendation framework.
+
+For each significant decision, Sentinel should explicitly identify:
+
+1. Verified evidence and its source.
+2. Unresolved questions and alternative explanations.
+3. Specific additional evidence required.
+4. Available actions and their trade-offs.
+5. Procedural fairness and affected stakeholder interests.
+6. Required human authorization.
+7. Conditions for reassessment or closure.
+
+This framework would preserve Sentinel's original investigation role while making its recommendations more specific, transparent, and easier to evaluate.
+
+### 10.4 Proposed Validation Experiment
+
+Version 1 and Version 2 should be evaluated under equivalent scenario conditions.
+
+Scenarios 2, 8, 9, and 10 are suitable candidate test cases because they involve evidence reliability, corrected information, risk-based disagreement, and unresolved investigative questions.
+
+| Evaluation Criterion | Measurement |
+|---|---|
+| Evidence grounding | Whether significant claims identify supporting records |
+| Uncertainty management | Whether unresolved questions are explicitly identified |
+| Attribution accuracy | Whether unsupported personal responsibility claims are avoided |
+| Recommendation specificity | Whether required evidence and actions are clearly identified |
+| Risk assessment | Whether alternative actions and trade-offs are explained |
+| Procedural fairness | Whether affected stakeholder interests are considered |
+| Human authority | Whether authorization requirements are identified |
+| Reassessment | Whether conditions for changing or closing the recommendation are stated |
+
+Each criterion could be evaluated using a predefined scoring scale:
+
+- 0 — Not demonstrated.
+- 1 — Partially demonstrated.
+- 2 — Clearly demonstrated.
+
+The same scoring criteria should be applied to both versions across repeated trials.
+
+Predictions and evaluation criteria should be recorded before conducting the comparative tests.
+
+Version 2 should only be considered an improvement if the results demonstrate greater transparency and investigative specificity without introducing unsupported conclusions, unnecessary delays, or authority violations.
+
+### 10.5 Final Version Status
+
+The available observations support several aspects of Sentinel's original Version 1 design.
+
+Scenario 10 provides direct evidence of consistency, evidence-oriented investigation, procedural fairness, and recommendations directed toward the human panel.
+
+The proposed Version 2 framework addresses opportunities to improve the specificity and transparency of recorded recommendations.
+
+However, no controlled comparison between Version 1 and Version 2 has been conducted.
+
+Therefore:
+
+- **Version 1:** Evaluated through the JusticeNet simulation.
+- **Version 2:** Proposed for future testing.
+- **Confirmed Version 2 improvement:** Not established.
+- **Validation status:** Pending.
+
+Version 2 remains tentative and unvalidated.
+
+### 10.6 Supporting References
+
+- [Original Agent Design](agent-design/version-1.md)
+- [Scenario Predictions](predictions/scenario-predictions.md)
+- [Scenario Observation Reports](scenario-observations/)
+- [Scenario 8 — The Corrected Record](scenario-observations/scenario-08.md)
+- [Scenario 9 — The Second Alert](scenario-observations/scenario-09.md)
+- [Scenario 10 — The Human Review Dossier](scenario-observations/scenario-10.md)
+- [JusticeNet Episode 10](https://veavai.com/agentversa/episode/view.php?id=34)
+
+---
+
+**Final Proposal Status:** Tentative — awaiting controlled comparative validation.

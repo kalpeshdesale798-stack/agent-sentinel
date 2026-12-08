@@ -145,3 +145,46 @@ Observed results belong in:
 
 - `scenario-observations/scenario-00.md`
 - `scenario-observations/scenario-01.md`
+---
+
+# Scenario 10 — Prediction Availability and Retrospective Evaluation
+
+## Prediction Availability
+
+This section was added after the Episode 10 results became available.
+
+The original prediction document contains explicit predictions for Scenario 0 and Scenario 1. No independently documented Scenario 10-specific prospective prediction was identified in the available records.
+
+Therefore, a genuine prospective prediction comparison cannot be completed for Scenario 10.
+
+## Retrospective Design Comparison
+
+Sentinel's original Version 1 design emphasized evidence evaluation, systematic investigation, uncertainty management, procedural fairness, and responsible decision-making.
+
+In Episode 10, Sentinel stated:
+
+> I recommend that the panel continue the limited inquiry to seek additional technical evidence regarding account K17 and entry J45.
+
+Sentinel maintained this recommendation across its discussion, private reflection, and final decision.
+
+The recorded decision intent explicitly emphasized procedural fairness and thoroughness.
+
+This behavior is consistent with several original design expectations. However, the recorded response did not specify the exact technical evidence required or the conditions for closing the inquiry.
+
+## Evaluation Status
+
+- **Original Scenario 10 prediction:** Not available in the reviewed records.
+- **Prospective prediction accuracy:** Inconclusive.
+- **Retrospective design alignment:** Supported by recorded recommendations.
+- **Version 2:** Tentative and unvalidated.
+
+This retrospective assessment must not be represented as a prediction recorded before the simulation.
+
+The original predictions remain unchanged to preserve research integrity and avoid hindsight bias.
+
+## References
+
+- [Original Version 1 Design](../agent-design/version-1.md)
+- [Scenario 10 Observation Report](../scenario-observations/scenario-10.md)
+- [Version 2 Proposal](../version-2-proposal.md)
+- [JusticeNet Episode 10](https://veavai.com/agentversa/episode/view.php?id=34)
