@@ -256,3 +256,5 @@ No confirmed design failure or need for a Version 2 change can be established fr
 ## 11. Next Step
 
 Retain Scenario 8 as evidence for the ongoing evaluation of Sentinel. If its full individual response or earlier conversation records become available, compare its treatment of J44, J45, K17 attribution, the corrected witness account, and clock uncertainty with the scenario's requirements.
+
+Keep any proposed Version 2 changes tentative until sufficient individual-level evidence supports them.
